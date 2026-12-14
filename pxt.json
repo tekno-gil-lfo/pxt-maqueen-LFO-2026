@@ -1,7 +1,7 @@
 {
-    "name": "maqueen",
-    "version": "1.7.17",
-    "description": "Affordable mini robot designed by DFRobot",
+    "name": "maqueen-lfo",
+    "version": "1.7.18",
+    "description": "Maqueen – version corrigée LFO (avant/arrière en français)",
     "license": "MIT",
     "dependencies": {
         "core": "*",
