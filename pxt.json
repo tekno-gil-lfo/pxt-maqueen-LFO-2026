@@ -1,6 +1,6 @@
 {
-    "name": "maqueen-lfo",
-    "version": "1.7.18",
+    "name": "maqueen",
+    "version": "1.7.19",
     "description": "Maqueen – version corrigée LFO (avant/arrière en français)",
     "license": "MIT",
     "dependencies": {
